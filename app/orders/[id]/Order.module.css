@@ -1,0 +1,35 @@
+/* CONTAINER */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+/* TITLE */
+.container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* CARD */
+.card {
+  background: #020617;
+  color: #e5e7eb;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+}
+
+/* ITEM */
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* DIVIDER */
+.card hr {
+  border: none;
+  border-top: 1px solid #1f2937;
+  margin: 15px 0;
+}

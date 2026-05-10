@@ -1,0 +1,111 @@
+.container {
+  min-height: 100vh;
+  background: #020617;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 700px;
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.profileTop {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #2563eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.profileTop h2 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.profileTop p {
+  color: #94a3b8;
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.infoBox {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.infoBox label {
+  display: block;
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.infoBox p {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.actions {
+  margin-top: 35px;
+  display: flex;
+  gap: 15px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.actions button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 768px) {
+
+  .card {
+    padding: 25px;
+  }
+
+  .profileTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

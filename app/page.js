@@ -1,66 +1,73 @@
-import Image from "next/image";
 import styles from "./page.module.css";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
+    <main className={styles.main}>
+
+      {/* HERO SECTION */}
+      <section className={styles.hero}>
+        <div className={styles.heroContent}>
+          <h1>Upgrade Your Style with CoderCollection</h1>
           <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+            Discover premium products curated for modern lifestyles.
+            Quality meets affordability.
           </p>
+          <Link href="/products" className={styles.cta}>
+            Shop Now
+          </Link>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* FEATURES */}
+      <section className={styles.features}>
+        <div className={styles.featureBox}>
+          <h3>🚚 Fast Delivery</h3>
+          <p>Get your orders delivered quickly and safely.</p>
         </div>
-      </main>
-    </div>
+
+        <div className={styles.featureBox}>
+          <h3>💎 Premium Quality</h3>
+          <p>Only the best products curated for you.</p>
+        </div>
+
+        <div className={styles.featureBox}>
+          <h3>🔒 Secure Payments</h3>
+          <p>100% safe and secure checkout experience.</p>
+        </div>
+      </section>
+
+      {/* CATEGORY / PROMO */}
+      <section className={styles.categories}>
+        <h2>Shop by Category</h2>
+
+        <div className={styles.grid}>
+          <div className={styles.card}>
+            <h3>Fashion</h3>
+            <p>Trendy outfits & accessories</p>
+          </div>
+
+          <div className={styles.card}>
+            <h3>Electronics</h3>
+            <p>Latest gadgets & devices</p>
+          </div>
+
+          <div className={styles.card}>
+            <h3>Essentials</h3>
+            <p>Daily needs made better</p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className={styles.ctaSection}>
+        <h2>Don’t Miss Out</h2>
+        <p>Exclusive deals available for a limited time.</p>
+        <Link href="/products" className={styles.cta}>
+          Explore Now
+        </Link>
+      </section>
+
+    </main>
   );
 }
